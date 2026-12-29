@@ -75,10 +75,10 @@ const { toE164 } = require("@mohmad-dev/arabic-kit/eg-phone");
 | Subpath | Standalone package | What it does |
 | --- | --- | --- |
 | `@mohmad-dev/arabic-kit/egypt-id` | [`@mohmad-dev/egypt-id-js`](https://www.npmjs.com/package/@mohmad-dev/egypt-id-js) | Parse/validate 14-digit Egyptian national IDs: birth date, governorate, gender, age |
-| `@mohmad-dev/arabic-kit/eg-phone` | `@mohmad-dev/eg-phone-js` | Clean, validate, format (E.164/national), detect operator, mask Egyptian mobiles (010/011/012/015) |
-| `@mohmad-dev/arabic-kit/arabic-money` | `@mohmad-dev/arabic-money-js` | Format/parse money for EGP, SAR, AED, USD, QAR, KWD, BHD, OMR with exact integer minor units |
-| `@mohmad-dev/arabic-kit/arabic-amount-words` | `@mohmad-dev/arabic-amount-words-js` | Tafqeet (تفقيط): amounts in Arabic words for invoices/cheques (EGP, SAR, AED, USD) |
-| `@mohmad-dev/arabic-kit/arabic-slug` | `@mohmad-dev/arabic-slug-js` | Arabic/mixed text → URL-safe slugs with transliteration and diacritic removal |
+| `@mohmad-dev/arabic-kit/eg-phone` | [`@mohmad-dev/eg-phone-js`](https://www.npmjs.com/package/@mohmad-dev/eg-phone-js) | Clean, validate, format (E.164/national), detect operator, mask Egyptian mobiles (010/011/012/015) |
+| `@mohmad-dev/arabic-kit/arabic-money` | [`@mohmad-dev/arabic-money-js`](https://www.npmjs.com/package/@mohmad-dev/arabic-money-js) | Format/parse money for EGP, SAR, AED, USD, QAR, KWD, BHD, OMR with exact integer minor units |
+| `@mohmad-dev/arabic-kit/arabic-amount-words` | [`@mohmad-dev/arabic-amount-words-js`](https://www.npmjs.com/package/@mohmad-dev/arabic-amount-words-js) | Tafqeet (تفقيط): amounts in Arabic words for invoices/cheques (EGP, SAR, AED, USD) |
+| `@mohmad-dev/arabic-kit/arabic-slug` | [`@mohmad-dev/arabic-slug-js`](https://www.npmjs.com/package/@mohmad-dev/arabic-slug-js) | Arabic/mixed text → URL-safe slugs with transliteration and diacritic removal |
 
 Full API docs live in each standalone package's README; every export is
 re-exported unchanged, including types.
@@ -92,3 +92,7 @@ separate API to learn or break here.
 ## License
 
 MIT © Mohamed Ahmed Marai Omar
+
+## Related packages
+
+- [`@mohmad-dev/arabic-helpers-js`](https://www.npmjs.com/package/@mohmad-dev/arabic-helpers-js) — Arabic dates, digits, text and phone helpers
