@@ -1,1 +1,130 @@
-{"author":{"name":"Mohamed Ahmed Marai Omar","url":"https://github.com/mohmad-dev"},"bugs":{"url":"https://github.com/mohmad-dev/arabic-kit/issues"},"dependencies":{"@mohmad-dev/arabic-amount-words-js":"file:../arabic-amount-words-js","@mohmad-dev/arabic-money-js":"file:../arabic-money-js","@mohmad-dev/arabic-slug-js":"file:../arabic-slug-js","@mohmad-dev/eg-phone-js":"file:../eg-phone-js","@mohmad-dev/egypt-id-js":"file:../egypt-id-js-release"},"description":"Umbrella package for Arabic/Egyptian developer utilities: Egyptian national ID, Egyptian mobile numbers, Arabic money formatting, tafqeet (amounts in Arabic words) and Arabic slugs. Pure re-exports, zero logic of its own.","devDependencies":{"typescript":"^5.7.0"},"engines":{"node":">=18"},"exports":{".":{"import":{"default":"./dist/esm/index.js","types":"./dist/esm/index.d.ts"},"require":{"default":"./dist/cjs/index.js","types":"./dist/cjs/index.d.ts"}},"./arabic-amount-words":{"import":{"default":"./dist/esm/arabic-amount-words.js","types":"./dist/esm/arabic-amount-words.d.ts"},"require":{"default":"./dist/cjs/arabic-amount-words.js","types":"./dist/cjs/arabic-amount-words.d.ts"}},"./arabic-money":{"import":{"default":"./dist/esm/arabic-money.js","types":"./dist/esm/arabic-money.d.ts"},"require":{"default":"./dist/cjs/arabic-money.js","types":"./dist/cjs/arabic-money.d.ts"}},"./arabic-slug":{"import":{"default":"./dist/esm/arabic-slug.js","types":"./dist/esm/arabic-slug.d.ts"},"require":{"default":"./dist/cjs/arabic-slug.js","types":"./dist/cjs/arabic-slug.d.ts"}},"./eg-phone":{"import":{"default":"./dist/esm/eg-phone.js","types":"./dist/esm/eg-phone.d.ts"},"require":{"default":"./dist/cjs/eg-phone.js","types":"./dist/cjs/eg-phone.d.ts"}},"./egypt-id":{"import":{"default":"./dist/esm/egypt-id.js","types":"./dist/esm/egypt-id.d.ts"},"require":{"default":"./dist/cjs/egypt-id.js","types":"./dist/cjs/egypt-id.d.ts"}},"./package.json":"./package.json"},"files":["dist","README.md","CHANGELOG.md","LICENSE"],"homepage":"https://github.com/mohmad-dev/arabic-kit#readme","keywords":["arabic","egypt","egyptian","national-id","phone","money","tafqeet","تفقيط","slug","i18n","rtl","typescript","esm","commonjs"],"license":"MIT","main":"./dist/cjs/index.js","module":"./dist/esm/index.js","name":"@mohmad-dev/arabic-kit","publishConfig":{"access":"public"},"repository":{"type":"git","url":"git+https://github.com/mohmad-dev/arabic-kit.git"},"scripts":{"build":"tsc -p tsconfig.esm.json && tsc -p tsconfig.cjs.json && node -e \"const fs=require('fs');fs.writeFileSync('dist/esm/package.json',JSON.stringify({type:'module'})+'\\n');fs.writeFileSync('dist/cjs/package.json',JSON.stringify({type:'commonjs'})+'\\n')\"","prepublishOnly":"node scripts/check-publish.mjs && npm run typecheck && npm test","test":"npm run build && node --test test/esm.test.mjs test/cjs.test.cjs","typecheck":"tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit"},"sideEffects":false,"type":"commonjs","types":"./dist/esm/index.d.ts","version":"0.1.0"}
+{
+  "author": {
+    "name": "Mohamed Ahmed Marai Omar",
+    "url": "https://github.com/mohmad-dev"
+  },
+  "bugs": {
+    "url": "https://github.com/mohmad-dev/arabic-kit/issues"
+  },
+  "dependencies": {
+    "@mohmad-dev/arabic-amount-words-js": "^0.1.0",
+    "@mohmad-dev/arabic-money-js": "^0.1.0",
+    "@mohmad-dev/arabic-slug-js": "^0.1.0",
+    "@mohmad-dev/eg-phone-js": "^0.1.0",
+    "@mohmad-dev/egypt-id-js": "^1.30.1"
+  },
+  "description": "Umbrella package for Arabic/Egyptian developer utilities: Egyptian national ID, Egyptian mobile numbers, Arabic money formatting, tafqeet (amounts in Arabic words) and Arabic slugs. Pure re-exports, zero logic of its own.",
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "import": {
+        "default": "./dist/esm/index.js",
+        "types": "./dist/esm/index.d.ts"
+      },
+      "require": {
+        "default": "./dist/cjs/index.js",
+        "types": "./dist/cjs/index.d.ts"
+      }
+    },
+    "./arabic-amount-words": {
+      "import": {
+        "default": "./dist/esm/arabic-amount-words.js",
+        "types": "./dist/esm/arabic-amount-words.d.ts"
+      },
+      "require": {
+        "default": "./dist/cjs/arabic-amount-words.js",
+        "types": "./dist/cjs/arabic-amount-words.d.ts"
+      }
+    },
+    "./arabic-money": {
+      "import": {
+        "default": "./dist/esm/arabic-money.js",
+        "types": "./dist/esm/arabic-money.d.ts"
+      },
+      "require": {
+        "default": "./dist/cjs/arabic-money.js",
+        "types": "./dist/cjs/arabic-money.d.ts"
+      }
+    },
+    "./arabic-slug": {
+      "import": {
+        "default": "./dist/esm/arabic-slug.js",
+        "types": "./dist/esm/arabic-slug.d.ts"
+      },
+      "require": {
+        "default": "./dist/cjs/arabic-slug.js",
+        "types": "./dist/cjs/arabic-slug.d.ts"
+      }
+    },
+    "./eg-phone": {
+      "import": {
+        "default": "./dist/esm/eg-phone.js",
+        "types": "./dist/esm/eg-phone.d.ts"
+      },
+      "require": {
+        "default": "./dist/cjs/eg-phone.js",
+        "types": "./dist/cjs/eg-phone.d.ts"
+      }
+    },
+    "./egypt-id": {
+      "import": {
+        "default": "./dist/esm/egypt-id.js",
+        "types": "./dist/esm/egypt-id.d.ts"
+      },
+      "require": {
+        "default": "./dist/cjs/egypt-id.js",
+        "types": "./dist/cjs/egypt-id.d.ts"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "homepage": "https://github.com/mohmad-dev/arabic-kit#readme",
+  "keywords": [
+    "arabic",
+    "egypt",
+    "egyptian",
+    "national-id",
+    "phone",
+    "money",
+    "tafqeet",
+    "تفقيط",
+    "slug",
+    "i18n",
+    "rtl",
+    "typescript",
+    "esm",
+    "commonjs"
+  ],
+  "license": "MIT",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "name": "@mohmad-dev/arabic-kit",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohmad-dev/arabic-kit.git"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.esm.json && tsc -p tsconfig.cjs.json && node -e \"const fs=require('fs');fs.writeFileSync('dist/esm/package.json',JSON.stringify({type:'module'})+'\\n');fs.writeFileSync('dist/cjs/package.json',JSON.stringify({type:'commonjs'})+'\\n')\"",
+    "prepublishOnly": "node scripts/check-publish.mjs && npm run typecheck && npm test",
+    "test": "npm run build && node --test test/esm.test.mjs test/cjs.test.cjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit"
+  },
+  "sideEffects": false,
+  "type": "commonjs",
+  "types": "./dist/esm/index.d.ts",
+  "version": "0.1.0"
+}
