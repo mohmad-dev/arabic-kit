@@ -89,7 +89,7 @@
     "CHANGELOG.md",
     "LICENSE"
   ],
-  "homepage": "https://github.com/mohmad-dev/arabic-kit#readme",
+  "homepage": "https://www.npmjs.com/package/@mohmad-dev/arabic-kit",
   "keywords": [
     "arabic",
     "egypt",
@@ -104,7 +104,16 @@
     "rtl",
     "typescript",
     "esm",
-    "commonjs"
+    "commonjs",
+    "slugify",
+    "phone-number",
+    "validation",
+    "zero-dependencies",
+    "nodejs",
+    "egyptian-national-id",
+    "invoice",
+    "cheque",
+    "arabic-utilities"
   ],
   "license": "MIT",
   "main": "./dist/cjs/index.js",

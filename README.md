@@ -1,5 +1,7 @@
 # @mohmad-dev/arabic-kit
 
+[![npm version](https://img.shields.io/npm/v/%40mohmad-dev%2Farabic-kit)](https://www.npmjs.com/package/@mohmad-dev/arabic-kit) [![npm downloads](https://img.shields.io/npm/dm/%40mohmad-dev%2Farabic-kit)](https://www.npmjs.com/package/@mohmad-dev/arabic-kit) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 One install for the Arabic/Egyptian developer toolkit: Egyptian national ID
 parsing, Egyptian mobile numbers, Arabic money formatting, tafqeet (amounts
 written out in Arabic words for invoices/cheques), and Arabic URL slugs.
@@ -92,6 +94,27 @@ separate API to learn or break here.
 ## License
 
 MIT © Mohamed Ahmed Marai Omar
+
+## Real-world integration: invoice checkout (Next.js / Node)
+
+```ts
+import { phone, money, words, slug } from "@mohmad-dev/arabic-kit";
+
+// Validate + normalize a customer mobile before sending an OTP
+const mobile = phone.toE164("0101 234 5678"); // "+201012345678"
+
+// Store money as integer minor units, format only for display
+const total = money.formatMoney(123456, { currency: "EGP" }); // "1,234.56 ج.م."
+
+// Print the amount in Arabic words on the invoice (tafqeet)
+const inWords = words.amountToArabicWords("1234.56", "EGP", { only: true });
+
+// SEO-safe URL slug from an Arabic product title
+const urlSlug = slug.arabicSlug("أفضل مطعم في القاهرة 2026");
+```
+
+Runnable examples for Next.js, NestJS, React Hook Form and an invoice
+workflow live in [`examples/`](examples/).
 
 ## Related packages
 
