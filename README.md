@@ -1,5 +1,7 @@
 # @mohmad-dev/arabic-kit
 
+English | [العربية](README.ar.md)
+
 [![npm version](https://img.shields.io/npm/v/%40mohmad-dev%2Farabic-kit)](https://www.npmjs.com/package/@mohmad-dev/arabic-kit) [![npm downloads](https://img.shields.io/npm/dm/%40mohmad-dev%2Farabic-kit)](https://www.npmjs.com/package/@mohmad-dev/arabic-kit) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 One install for the Arabic/Egyptian developer toolkit: Egyptian national ID
